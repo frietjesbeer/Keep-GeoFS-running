@@ -1,2 +1,6 @@
 # Keep-GeoFS-running
-This simple userscript keeps GeoFS running, so you can do something else while your flight is making progress in the background
+This simple userscript keeps GeoFS running, so you can do something else without the sim being paused as soon as you leave the page.
+
+Works with both 3.9 and 4.0
+
+If you find an issue, please let me know
